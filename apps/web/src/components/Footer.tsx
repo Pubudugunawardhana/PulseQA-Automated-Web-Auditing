@@ -88,7 +88,7 @@ export function Footer() {
               <FooterLink href={`${REPO_URL}/security/advisories/new`}>Report a vulnerability</FooterLink>
             </li>
             <li>
-              <FooterLink href={`${REPO_URL}/blob/main/LICENSE`}>MIT License</FooterLink>
+              <FooterLink href={`${REPO_URL}/blob/main/LICENSE`}>License</FooterLink>
             </li>
           </Column>
         </div>
@@ -111,9 +111,9 @@ export function Footer() {
 
         <div className="mt-8 flex flex-col-reverse items-start justify-between gap-4 border-t border-line pt-6 text-xs text-faint sm:flex-row sm:items-center">
           <p>
-            © {year} PulseQA · Released under the{' '}
+            © {year} PulseQA · All rights reserved ·{' '}
             <a href={`${REPO_URL}/blob/main/LICENSE`} target="_blank" rel="noreferrer" className="hover:text-fg">
-              MIT License
+              License
             </a>
           </p>
           <a

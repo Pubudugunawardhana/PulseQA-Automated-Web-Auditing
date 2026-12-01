@@ -19,5 +19,5 @@
   "devDependencies": {
     "concurrently": "^10.0.7"
   },
-  "license": "MIT"
+  "license": "UNLICENSED"
 }

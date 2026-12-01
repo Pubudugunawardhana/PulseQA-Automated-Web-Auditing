@@ -16,7 +16,7 @@ Paste any URL → a real browser runs 11 checks and returns a scored report with
 ![Playwright](https://img.shields.io/badge/Playwright-Chromium-2EAD33?logo=playwright&logoColor=white)
 ![axe-core](https://img.shields.io/badge/axe--core-WCAG%202.1%20AA-663399)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-Neon-4169E1?logo=postgresql&logoColor=white)
-![License: MIT](https://img.shields.io/badge/license-MIT-blue)
+![License: All rights reserved](https://img.shields.io/badge/license-All_rights_reserved-red)
 ![Tests](https://img.shields.io/badge/tests-46%20passing-success)
 
 <img src="docs/screenshots/dashboard.png" alt="PulseQA audit dashboard: KPI tiles, top issues, check breakdown and score trend" width="900" />
@@ -482,7 +482,7 @@ npm start                    # API + dashboard on $PORT
 
 ## 📄 License & security
 
-- Released under the [MIT License](LICENSE).
+- All rights reserved. This code may not be copied, modified or distributed without written permission. See [LICENSE](LICENSE).
 - Found a vulnerability? Please report it privately — see [SECURITY.md](SECURITY.md).
 
 ---
